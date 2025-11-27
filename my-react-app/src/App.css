@@ -1,0 +1,24 @@
+
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+
+.right-side {
+  flex: 1;
+  transition: margin-left 0.3s ease;
+}
+
+.shifted {
+  margin-left: 256px;
+}
+
+
+.content-area {
+  background: #e8f0f9;
+  padding: 20px;
+  height: calc(100vh - 64px); 
+  overflow-y: auto;
+}
